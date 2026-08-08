@@ -1,0 +1,344 @@
+/* ANZIR - Eski Tasarım (Kötü Versiyon) */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 3px solid #cc0000;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.old-logo {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #cc0000;
+}
+
+.old-logo-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #cc0000;
+    letter-spacing: 2px;
+}
+
+.nav-links-area {
+    display: flex;
+    gap: 15px;
+}
+
+.old-nav-link {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+
+.old-nav-link:hover {
+    background-color: #cc0000;
+    color: #fff;
+}
+
+/* Hero Banner */
+.old-hero {
+    background-color: #1a1a1a;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23222" width="100" height="100"/><circle fill="%23333" cx="50" cy="50" r="40"/></svg>');
+    background-size: 100px;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #cc0000;
+}
+
+.hero-text-box h1 {
+    color: #ffffff;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-text-box p {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Marquee */
+.marquee-bar {
+    background-color: #cc0000;
+    color: #fff;
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.old-btn {
+    display: inline-block;
+    background-color: #cc0000;
+    color: #fff;
+    padding: 10px 25px;
+    text-decoration: none;
+    border: 2px solid #cc0000;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.old-btn:hover {
+    background-color: #a00000;
+    border-color: #a00000;
+}
+
+/* Section */
+.section-box {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px 15px;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 24px;
+    color: #cc0000;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed #cc0000;
+}
+
+/* Products Grid */
+.products-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.product-box {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.product-photo {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-bottom: 2px solid #eee;
+}
+
+.product-info-box {
+    padding: 15px;
+}
+
+.product-info-box h3 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.old-price-tag {
+    font-size: 22px;
+    font-weight: bold;
+    color: #cc0000;
+    margin-bottom: 5px;
+}
+
+.old-badge {
+    display: inline-block;
+    background-color: #ff6600;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+}
+
+.old-desc {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.buy-btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+}
+
+/* About */
+.about-section {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.about-content {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.about-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #cc0000;
+    flex-shrink: 0;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.about-text ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-text ul li {
+    font-size: 14px;
+    color: #333;
+    padding: 3px 0;
+}
+
+/* Contact */
+.contact-section {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contact-box {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-box p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.contact-form-box {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-form-box h3 {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.old-input {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+}
+
+.old-input:focus {
+    outline: none;
+    border-color: #cc0000;
+    background-color: #fff;
+}
+
+.old-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+}
+
+/* Footer */
+.old-footer {
+    background-color: #1a1a1a;
+    color: #999;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+    margin-top: 30px;
+    border-top: 3px solid #cc0000;
+}
+
+.old-footer p {
+    margin-bottom: 5px;
+}
+
+/* Responsive - but basic */
+@media (max-width: 768px) {
+    .nav-links-area {
+        display: none;
+    }
+    
+    .products-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-text-box h1 {
+        font-size: 24px;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
